@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Магазин ноутбуков</title>
+</head>
+<body>
+
+<h1>Магазин ноутбуков</h1>
+
+{% for laptop in laptops %}
+    <h2>{{ laptop.model }}</h2>
+    <p>Процессор: {{ laptop.processor }}</p>
+    <p>RAM: {{ laptop.ram }} GB</p>
+    <p>SSD: {{ laptop.ssd }} GB</p>
+    <p>Цена: {{ laptop.price }} сом</p>
+
+    <hr>
+{% endfor %}
+
+</body>
+</html>
